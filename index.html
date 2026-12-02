@@ -3,47 +3,44 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Shipstarter: TanStack Start starter template and showcase</title>
+    <title>Twinrise: AI creative tools · Maxh3, H3img and AI Rap Video</title>
     <meta
       name="description"
-      content="Shipstarter is a TanStack Start starter template with a typed oRPC API and a shadcn/ui design system. See the products built with it: Maxh3 (MiniMax H3 AI video generator) and H3img (MiniMax H3 Image AI image generator)."
+      content="AI creative tools by Twinrise: Maxh3, a MiniMax H3 AI video generator; H3img, a MiniMax H3 Image AI image generator; and AI Rap Video, which turns two photos into an AI rap video."
     />
-    <link
-      rel="canonical"
-      href="https://twinrise.github.io/"
-    />
+    <link rel="canonical" href="https://twinrise.github.io/" />
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <meta name="color-scheme" content="light dark" />
-    <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Shipstarter" />
-    <meta
-      property="og:title"
-      content="Shipstarter: TanStack Start starter template and showcase"
-    />
+    <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content="Twinrise" />
+    <meta property="og:title" content="Twinrise: AI creative tools · Maxh3, H3img and AI Rap Video" />
     <meta
       property="og:description"
-      content="A TanStack Start starter template, and the products built with it: Maxh3 and H3img."
+      content="Maxh3 (MiniMax H3 AI video generator), H3img (MiniMax H3 Image AI image generator) and AI Rap Video (AI rap videos from two photos), plus the open-source Shipstarter template."
     />
-    <meta
-      property="og:url"
-      content="https://twinrise.github.io/"
-    />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:url" content="https://twinrise.github.io/" />
+    <meta property="og:image" content="https://twinrise.github.io/images/h3img.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": "SoftwareSourceCode",
-            "name": "Shipstarter",
-            "description": "A TanStack Start starter template: a TypeScript monorepo with a typed oRPC API, a shadcn/ui design system and builds for Node, Vercel and Cloudflare Workers.",
-            "codeRepository": "https://github.com/twinrise/shipstarter-tanstack-start-core",
-            "programmingLanguage": "TypeScript",
-            "url": "https://github.com/twinrise/shipstarter-tanstack-start-core"
+            "@type": "Person",
+            "@id": "https://twinrise.github.io/#person",
+            "name": "Twinrise",
+            "url": "https://twinrise.github.io/",
+            "description": "Builds AI creative tools for the web.",
+            "sameAs": [
+              "https://github.com/twinrise"
+            ],
+            "image": "https://twinrise.github.io/images/avatar.png"
           },
           {
             "@type": "ItemList",
-            "name": "Built with Shipstarter",
+            "name": "Projects by Twinrise",
             "itemListElement": [
               {
                 "@type": "ListItem",
@@ -52,8 +49,12 @@
                   "@type": "WebApplication",
                   "name": "Maxh3",
                   "url": "https://maxh3.io/",
+                  "image": "https://twinrise.github.io/images/maxh3.png",
                   "applicationCategory": "MultimediaApplication",
                   "operatingSystem": "Web",
+                  "creator": {
+                    "@id": "https://twinrise.github.io/#person"
+                  },
                   "description": "MiniMax H3 (Hailuo 3) AI video generator: 4–15 s clips at native 2K with stereo audio from text, images, video and audio references, edited by describing the change."
                 }
               },
@@ -64,9 +65,43 @@
                   "@type": "WebApplication",
                   "name": "H3img",
                   "url": "https://h3img.app/",
+                  "image": "https://twinrise.github.io/images/h3img.jpg",
                   "applicationCategory": "MultimediaApplication",
                   "operatingSystem": "Web",
+                  "creator": {
+                    "@id": "https://twinrise.github.io/#person"
+                  },
                   "description": "MiniMax H3 Image AI image generator and editor: native 4K images, up to 16 reference images in one scene, edits you describe in words."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "WebApplication",
+                  "name": "AI Rap Video",
+                  "url": "https://rapvideoai.io/",
+                  "image": "https://twinrise.github.io/images/rapvideoai.jpg",
+                  "applicationCategory": "MultimediaApplication",
+                  "operatingSystem": "Web",
+                  "creator": {
+                    "@id": "https://twinrise.github.io/#person"
+                  },
+                  "description": "AI rap video generator: from two photos and a subject, the AI writes an original rap and stages two people in the Hotel Lobby trend or 7 other sets."
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "SoftwareSourceCode",
+                  "name": "Shipstarter",
+                  "codeRepository": "https://github.com/twinrise/shipstarter-tanstack-start-core",
+                  "programmingLanguage": "TypeScript",
+                  "author": {
+                    "@id": "https://twinrise.github.io/#person"
+                  },
+                  "description": "An open-source TanStack Start starter template with a typed oRPC API, a shadcn/ui design system and builds for Node, Vercel and Cloudflare Workers."
                 }
               }
             ]
@@ -74,28 +109,35 @@
         ]
       }
     </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Space+Grotesk:wght@500..700&display=swap"
+    />
     <style>
       :root {
-        --background: oklch(98.7% 0.002 197.1);
-        --foreground: oklch(14.8% 0.004 228.8);
-        --card: oklch(100% 0 0);
+        --bg: oklch(98.7% 0.002 197.1);
+        --card: #fff;
+        --text: oklch(14.8% 0.004 228.8);
         --muted: oklch(45% 0.017 213.2);
-        --border: oklch(92.5% 0.005 214.3);
-        --brand: oklch(58.8% 0.158 241.966);
-        --brand-strong: oklch(50% 0.134 242.749);
-        --on-brand: oklch(100% 0 0);
+        --line: oklch(92.5% 0.005 214.3);
+        --soft: oklch(96.3% 0.002 197.1);
+        --accent: oklch(50% 0.134 242.749);
+        --accent-soft: oklch(95.1% 0.026 236.824);
+        --heading: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
       }
 
       @media (prefers-color-scheme: dark) {
         :root {
-          --background: oklch(14.8% 0.004 228.8);
-          --foreground: oklch(98.7% 0.002 197.1);
-          --card: oklch(21.8% 0.008 223.9);
+          --bg: oklch(14.8% 0.004 228.8);
+          --card: oklch(18.5% 0.006 225);
+          --text: oklch(96.3% 0.002 197.1);
           --muted: oklch(72.3% 0.014 214.4);
-          --border: oklch(27.5% 0.011 216.9);
-          --brand: oklch(74.6% 0.16 232.661);
-          --brand-strong: oklch(74.6% 0.16 232.661);
-          --on-brand: oklch(14.8% 0.004 228.8);
+          --line: oklch(27.5% 0.011 216.9);
+          --soft: oklch(21.8% 0.008 223.9);
+          --accent: oklch(74.6% 0.16 232.661);
+          --accent-soft: oklch(29.3% 0.066 243.157);
         }
       }
 
@@ -103,20 +145,16 @@
         box-sizing: border-box;
       }
 
+      html {
+        scroll-behavior: smooth;
+      }
+
       body {
         margin: 0;
-        min-height: 100vh;
-        background: var(--background)
-          radial-gradient(
-            ellipse 80% 50% at 50% -20%,
-            color-mix(in oklab, var(--brand) 16%, transparent),
-            transparent
-          )
-          no-repeat;
-        color: var(--foreground);
-        font-family:
-          ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-        line-height: 1.6;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Geist, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.65;
         -webkit-font-smoothing: antialiased;
       }
 
@@ -124,292 +162,417 @@
         color: inherit;
       }
 
-      .container {
+      img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+      }
+
+      .wrap {
         width: 100%;
-        max-width: 64rem;
+        max-width: 72rem;
         margin-inline: auto;
         padding-inline: 1.25rem;
       }
 
-      header {
+      /* Top bar */
+      .top {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        border-bottom: 1px solid var(--line);
+        background: color-mix(in oklab, var(--bg) 85%, transparent);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+      }
+
+      .top .wrap {
         display: flex;
         align-items: center;
         justify-content: space-between;
         height: 4rem;
       }
 
-      .brand {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.625rem;
+      .site {
+        font-family: var(--heading);
         font-size: 1.125rem;
-        font-weight: 650;
-        letter-spacing: -0.01em;
+        font-weight: 700;
         text-decoration: none;
       }
 
-      .brand svg {
-        width: 1.75rem;
-        height: 1.75rem;
-      }
-
-      .tile {
-        fill: var(--brand);
-      }
-
-      .mark {
-        stroke: var(--on-brand);
-      }
-
-      .nav-link {
-        color: var(--muted);
-        font-size: 0.875rem;
-        font-weight: 500;
-        text-decoration: none;
-      }
-
-      .nav-link:hover {
-        color: var(--foreground);
-      }
-
-      main {
-        padding-block: 4rem 6rem;
-      }
-
-      .eyebrow {
-        margin: 0;
-        color: var(--brand-strong);
-        font-size: 0.875rem;
-        font-weight: 600;
-      }
-
-      h1 {
-        margin: 0.75rem 0 0;
-        font-size: clamp(3rem, 8vw, 4.5rem);
-        line-height: 1;
-        letter-spacing: -0.03em;
-      }
-
-      .lead {
-        max-width: 38rem;
-        margin: 1.5rem 0 0;
-        color: var(--muted);
-        font-size: 1.125rem;
-      }
-
-      .button {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.375rem;
-        margin-top: 2rem;
-        padding: 0.625rem 1.125rem;
-        border-radius: 999px;
-        background: var(--brand-strong);
-        color: var(--on-brand);
+      .top nav {
+        display: flex;
+        gap: 1.5rem;
         font-size: 0.9375rem;
-        font-weight: 600;
+      }
+
+      .top nav a {
+        color: var(--muted);
         text-decoration: none;
       }
 
-      .button:hover {
-        opacity: 0.9;
+      .top nav a:hover {
+        color: var(--text);
       }
 
+      /* Two columns: profile sidebar + content */
+      .layout {
+        display: grid;
+        gap: 2.5rem;
+        padding-block: 2.5rem 4rem;
+      }
+
+      @media (min-width: 56rem) {
+        .layout {
+          grid-template-columns: 16.5rem minmax(0, 1fr);
+          gap: 4rem;
+          padding-top: 3.5rem;
+        }
+
+        .profile {
+          position: sticky;
+          top: 6rem;
+          align-self: start;
+        }
+      }
+
+      .avatar {
+        width: 9rem;
+        height: 9rem;
+        border-radius: 50%;
+        box-shadow:
+          0 0 0 6px var(--bg),
+          0 0 0 7px var(--line),
+          0 24px 48px -24px oklch(50% 0.134 242.749 / 0.6);
+      }
+
+      .profile h1 {
+        margin: 1.5rem 0 0;
+        font-family: var(--heading);
+        font-size: 1.75rem;
+        letter-spacing: -0.02em;
+        line-height: 1.2;
+      }
+
+      .tagline {
+        margin: 0.25rem 0 0;
+        color: var(--accent);
+        font-weight: 600;
+      }
+
+      .bio {
+        margin: 0.9rem 0 0;
+        color: var(--muted);
+        font-size: 0.9375rem;
+      }
+
+      .links {
+        display: grid;
+        gap: 0.6rem;
+        margin: 1.5rem 0 0;
+        padding: 1.25rem 0 0;
+        border-top: 1px solid var(--line);
+        list-style: none;
+        font-size: 0.9375rem;
+      }
+
+      .links a {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        color: var(--muted);
+        text-decoration: none;
+      }
+
+      .links a:hover {
+        color: var(--accent);
+      }
+
+      .links svg {
+        width: 1.1rem;
+        height: 1.1rem;
+        flex-shrink: 0;
+      }
+
+      /* Content */
       section {
-        margin-top: 5rem;
+        scroll-margin-top: 5.5rem;
+      }
+
+      section + section {
+        margin-top: 3.5rem;
       }
 
       h2 {
-        margin: 0;
-        font-size: 1.75rem;
-        letter-spacing: -0.02em;
+        margin: 0 0 1.25rem;
+        padding-bottom: 0.6rem;
+        border-bottom: 1px solid var(--line);
+        font-family: var(--heading);
+        font-size: 1.5rem;
+        letter-spacing: -0.015em;
       }
 
-      .section-lead {
-        margin: 0.5rem 0 0;
-        color: var(--muted);
+      .intro p {
+        margin: 0 0 1rem;
+        font-size: 1.0625rem;
       }
 
-      .grid {
+      .intro a {
+        color: var(--accent);
+        text-underline-offset: 3px;
+      }
+
+      .item {
+        position: relative;
         display: grid;
-        gap: 1rem;
-        margin: 1.75rem 0 0;
-        padding: 0;
-        list-style: none;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 1rem;
+        background: var(--card);
+        transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
       }
 
-      @media (min-width: 48rem) {
-        .grid {
-          grid-template-columns: repeat(2, 1fr);
+      .item + .item {
+        margin-top: 1rem;
+      }
+
+      .item:hover {
+        border-color: color-mix(in oklab, var(--accent) 45%, var(--line));
+        box-shadow: 0 18px 40px -24px color-mix(in oklab, var(--accent) 60%, transparent);
+        transform: translateY(-2px);
+      }
+
+      @media (min-width: 40rem) {
+        .item.with-media {
+          grid-template-columns: 15rem minmax(0, 1fr);
         }
+      }
 
-        .grid.four {
-          grid-template-columns: repeat(4, 1fr);
+      .item .media {
+        aspect-ratio: 1200 / 630;
+        overflow: hidden;
+        background: var(--soft);
+      }
+
+      @media (min-width: 40rem) {
+        .item .media {
+          aspect-ratio: auto;
+          border-right: 1px solid var(--line);
         }
       }
 
-      .card {
-        padding: 1.5rem;
-        border: 1px solid var(--border);
-        border-radius: 1.25rem;
-        background: color-mix(in oklab, var(--card) 70%, transparent);
+      .item .media img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
       }
 
-      .card h3 {
-        margin: 0;
-        font-size: 1.125rem;
+      .item .text {
+        padding: 1.25rem 1.4rem 1.35rem;
+      }
+
+      .label {
+        display: inline-block;
+        padding: 0.1rem 0.55rem;
+        border-radius: 999px;
+        background: var(--accent-soft);
+        color: var(--accent);
+        font-size: 0.75rem;
+        font-weight: 600;
+      }
+
+      .item h3 {
+        margin: 0.6rem 0 0;
+        font-family: var(--heading);
+        font-size: 1.1875rem;
         letter-spacing: -0.01em;
+        line-height: 1.3;
       }
 
-      .card h3 a {
+      .item h3 a {
         text-decoration: none;
       }
 
-      .card h3 a:hover {
-        color: var(--brand-strong);
+      .item h3 a::after {
+        content: "";
+        position: absolute;
+        inset: 0;
       }
 
-      .card p {
-        margin: 0.5rem 0 0;
+      .item p {
+        margin: 0.45rem 0 0;
         color: var(--muted);
         font-size: 0.9375rem;
       }
 
-      .visit {
+      .item .url {
         display: inline-block;
-        margin-top: 1rem;
-        color: var(--brand-strong);
+        margin-top: 0.75rem;
+        color: var(--accent);
         font-size: 0.875rem;
         font-weight: 600;
-        text-decoration: none;
-      }
-
-      .visit:hover {
-        text-decoration: underline;
       }
 
       footer {
-        padding-block: 2rem;
-        border-top: 1px solid var(--border);
+        border-top: 1px solid var(--line);
         color: var(--muted);
         font-size: 0.875rem;
       }
 
+      footer .wrap {
+        padding-block: 1.75rem;
+      }
+
       a:focus-visible {
-        outline: 2px solid var(--brand);
+        outline: 2px solid var(--accent);
         outline-offset: 3px;
         border-radius: 0.25rem;
       }
     </style>
   </head>
   <body>
-    <header class="container">
-      <a class="brand" href="./">
-        <svg viewBox="0 0 32 32" aria-hidden="true">
-          <rect class="tile" width="32" height="32" rx="8" />
-          <g
-            class="mark"
-            fill="none"
-            stroke-width="3"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-          >
-            <path d="M10 15.5 16 9.5l6 6" />
-            <path d="M10 22.5 16 16.5l6 6" opacity="0.6" />
-          </g>
-        </svg>
-        Shipstarter
-      </a>
-      <a
-        class="nav-link"
-        href="https://github.com/twinrise/shipstarter-tanstack-start-core"
-        >GitHub</a
-      >
+    <header class="top">
+      <div class="wrap">
+        <a class="site" href="./">Twinrise</a>
+        <nav aria-label="Main">
+          <a href="#products">Products</a>
+          <a href="#open-source">Open source</a>
+          <a href="https://github.com/twinrise">GitHub</a>
+        </nav>
+      </div>
     </header>
 
-    <main class="container">
-      <p class="eyebrow">TanStack Start starter template</p>
-      <h1>Shipstarter</h1>
-      <p class="lead">
-        The foundation we build our products on: TanStack Start pages, a typed
-        oRPC API, a shadcn/ui design system and one codebase that deploys to
-        Node, Vercel and Cloudflare Workers.
-      </p>
-      <a
-        class="button"
-        href="https://github.com/twinrise/shipstarter-tanstack-start-core"
-      >
-        View the template on GitHub
-      </a>
-
-      <section aria-labelledby="built-with">
-        <h2 id="built-with">Built with Shipstarter</h2>
-        <p class="section-lead">
-          Products running in production on this template.
-        </p>
-        <ul class="grid">
-          <li class="card">
-            <h3>
-              <a href="https://maxh3.io/"
-                >Maxh3: MiniMax H3 AI video generator</a
-              >
-            </h3>
-            <p>
-              Generate 4–15 second AI videos with MiniMax H3 (Hailuo 3) at
-              native 2K with stereo audio, from text, images, video and audio
-              references. Then change one thing by describing it.
-            </p>
-            <a class="visit" href="https://maxh3.io/">Visit maxh3.io</a>
+    <div class="wrap layout">
+      <aside class="profile" aria-label="Profile">
+        <img class="avatar" src="images/avatar.svg" alt="Twinrise avatar: two suns rising over the sea" width="144" height="144" />
+        <h1>Twinrise</h1>
+        <p class="tagline">AI creative tools for the web</p>
+        <p class="bio">I build AI products for video and images, and open-source the stack behind them.</p>
+        <ul class="links">
+          <li>
+            <a href="https://github.com/twinrise">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"
+                />
+              </svg>
+              github.com/twinrise
+            </a>
           </li>
-          <li class="card">
-            <h3>
-              <a href="https://h3img.app/"
-                >H3img: MiniMax H3 Image AI image generator</a
-              >
-            </h3>
-            <p>
-              Generate and edit native 4K AI images with MiniMax H3 Image: about
-              16 megapixels, up to 16 reference images in one scene, Chinese and
-              English text, and edits you describe in words.
-            </p>
-            <a class="visit" href="https://h3img.app/">Visit h3img.app</a>
+          <li>
+            <a href="https://maxh3.io/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="5" width="15" height="14" rx="3" />
+                <path d="m17 10 5-3v10l-5-3" />
+              </svg>
+              Maxh3 · AI video generator
+            </a>
           </li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="inside">
-        <h2 id="inside">What is inside</h2>
-        <ul class="four grid">
-          <li class="card">
-            <h3>TanStack Start</h3>
-            <p>
-              File-based routes, server rendering and server routes on Vite.
-            </p>
+          <li>
+            <a href="https://h3img.app/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="9" cy="9" r="2" />
+                <path d="m21 15-4.5-4.5L5 21" />
+              </svg>
+              H3img · AI image generator
+            </a>
           </li>
-          <li class="card">
-            <h3>Typed API</h3>
-            <p>oRPC procedures with Zod validation, typed from server to UI.</p>
-          </li>
-          <li class="card">
-            <h3>Design system</h3>
-            <p>Tailwind CSS and shadcn/ui on shared tokens, light and dark.</p>
-          </li>
-          <li class="card">
-            <h3>Deploy anywhere</h3>
-            <p>One app that builds for Node, Vercel and Cloudflare Workers.</p>
+          <li>
+            <a href="https://rapvideoai.io/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="2" width="6" height="12" rx="3" />
+                <path d="M5 10a7 7 0 0 0 14 0" />
+                <path d="M12 17v5" />
+              </svg>
+              AI Rap Video · rap video generator
+            </a>
           </li>
         </ul>
-      </section>
-    </main>
+      </aside>
+
+      <main>
+        <section class="intro" aria-labelledby="about-title">
+          <h2 id="about-title">About</h2>
+          <p>
+            I build AI creative tools for the web. <a href="https://maxh3.io/">Maxh3</a> turns
+            prompts into videos with sound, <a href="https://h3img.app/">H3img</a> makes 4K
+            images you can edit in words, and <a href="https://rapvideoai.io/">AI Rap Video</a>
+            turns two photos into a rap video starring you and a friend.
+          </p>
+          <p>
+            Maxh3 and H3img run on <a href="https://github.com/twinrise/shipstarter-tanstack-start-core">Shipstarter</a>,
+            the TanStack Start template I maintain in the open.
+          </p>
+        </section>
+
+        <section id="products" aria-labelledby="products-title">
+          <h2 id="products-title">Products</h2>
+          <article class="item with-media">
+            <div class="media">
+              <img src="images/maxh3.png" style="object-position: 0% 50%" alt="Maxh3: every top AI video model, one workspace" width="1200" height="630" loading="lazy" decoding="async" />
+            </div>
+            <div class="text">
+              <span class="label">AI video</span>
+              <h3><a href="https://maxh3.io/">Maxh3: MiniMax H3 AI video generator</a></h3>
+              <p>
+                Generate 4–15 second AI videos with MiniMax H3 (Hailuo 3) at native 2K with stereo
+                audio, then change one thing by describing it.
+              </p>
+              <span class="url">maxh3.io →</span>
+            </div>
+          </article>
+          <article class="item with-media">
+            <div class="media">
+              <img src="images/h3img.jpg" alt="A dark gallery of floating images made with MiniMax H3 Image" width="1200" height="630" loading="lazy" decoding="async" />
+            </div>
+            <div class="text">
+              <span class="label">AI image</span>
+              <h3><a href="https://h3img.app/">H3img: MiniMax H3 Image AI image generator</a></h3>
+              <p>
+                Generate and edit native 4K AI images with MiniMax H3 Image, with up to 16
+                reference images in one scene.
+              </p>
+              <span class="url">h3img.app →</span>
+            </div>
+          </article>
+          <article class="item with-media">
+            <div class="media">
+              <img src="images/rapvideoai.jpg" style="object-position: 0% 50%" alt="Friends rapping at a microphone on three AI Rap Video stages" width="1200" height="630" loading="lazy" decoding="async" />
+            </div>
+            <div class="text">
+              <span class="label">AI music video</span>
+              <h3><a href="https://rapvideoai.io/">AI Rap Video: two-photo AI rap video generator</a></h3>
+              <p>
+                Add two photos and a subject: the AI writes an original rap and stages you and a
+                friend in the Hotel Lobby trend or 7 other sets. No app, ready in minutes.
+              </p>
+              <span class="url">rapvideoai.io →</span>
+            </div>
+          </article>
+        </section>
+
+        <section id="open-source" aria-labelledby="oss-title">
+          <h2 id="oss-title">Open source</h2>
+          <article class="item">
+            <div class="text">
+              <span class="label">TanStack Start template</span>
+              <h3>
+                <a href="https://github.com/twinrise/shipstarter-tanstack-start-core">Shipstarter</a>
+              </h3>
+              <p>
+                A TypeScript monorepo for full-stack products: TanStack Start, a typed oRPC API, a
+                shadcn/ui design system, and builds for Node, Vercel and Cloudflare Workers.
+              </p>
+              <span class="url">github.com/twinrise/shipstarter-tanstack-start-core →</span>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
 
     <footer>
-      <div class="container">
-        Built something with Shipstarter? Open a pull request on
-        <a href="https://github.com/twinrise/shipstarter-tanstack-start-core"
-          >GitHub</a
-        >
-        to add it here.
-      </div>
+      <div class="wrap">© 2026 Twinrise</div>
     </footer>
   </body>
 </html>

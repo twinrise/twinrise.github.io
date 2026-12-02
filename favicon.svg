@@ -1,24 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Shipstarter">
-  <title>Shipstarter</title>
-  <style>
-    .tile {
-      fill: oklch(0.588 0.158 241.966);
-    }
-    .mark {
-      stroke: oklch(1 0 0);
-    }
-    @media (prefers-color-scheme: dark) {
-      .tile {
-        fill: oklch(0.746 0.16 232.661);
-      }
-      .mark {
-        stroke: oklch(0.148 0.004 228.8);
-      }
-    }
-  </style>
-  <rect class="tile" width="32" height="32" rx="8" />
-  <g class="mark" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10 15.5 16 9.5l6 6" />
-    <path d="M10 22.5 16 16.5l6 6" opacity="0.6" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <clipPath id="circle"><circle cx="256" cy="256" r="256"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#071022"/>
+      <stop offset="0.55" stop-color="#0c4a6e"/>
+      <stop offset="0.62" stop-color="#0369a1"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sunA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#fb923c"/>
+    </linearGradient>
+    <linearGradient id="sunB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f472b6"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="reflection" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <clipPath id="above"><rect width="512" height="326"/></clipPath>
+  </defs>
+  <g clip-path="url(#circle)">
+    <rect width="512" height="512" fill="url(#sky)"/>
+    <circle cx="256" cy="326" r="230" fill="url(#glow)"/>
+    <g clip-path="url(#above)">
+      <circle cx="192" cy="326" r="126" fill="url(#sunA)"/>
+      <circle cx="320" cy="326" r="126" fill="url(#sunB)" opacity="0.92" style="mix-blend-mode:screen"/>
+    </g>
+    <rect y="326" width="512" height="186" fill="#071022"/>
+    <rect x="131" y="348" width="250" height="7" rx="3.5" fill="url(#reflection)" opacity="0.55"/>
+    <rect x="146" y="372" width="220" height="7" rx="3.5" fill="url(#reflection)" opacity="0.48"/>
+    <rect x="161" y="396" width="190" height="7" rx="3.5" fill="url(#reflection)" opacity="0.41"/>
+    <rect x="176" y="420" width="160" height="7" rx="3.5" fill="url(#reflection)" opacity="0.34"/>
+    <rect x="191" y="444" width="130" height="7" rx="3.5" fill="url(#reflection)" opacity="0.27"/>
+    <rect x="206" y="468" width="100" height="7" rx="3.5" fill="url(#reflection)" opacity="0.20"/>
+    <rect x="221" y="492" width="70" height="7" rx="3.5" fill="url(#reflection)" opacity="0.13"/>
   </g>
 </svg>
