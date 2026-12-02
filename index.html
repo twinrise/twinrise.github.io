@@ -423,6 +423,38 @@
         font-weight: 600;
       }
 
+      .item .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.6rem 1.25rem;
+        margin-top: auto;
+        padding-top: 0.9rem;
+      }
+
+      .item .actions .url {
+        margin-top: 0;
+        padding-top: 0;
+      }
+
+      /* Sits above the card-wide repo link so it gets its own clicks. */
+      .item .demo {
+        position: relative;
+        z-index: 1;
+        padding: 0.35rem 0.9rem;
+        border-radius: 999px;
+        background: var(--accent);
+        color: var(--bg);
+        font-size: 0.875rem;
+        font-weight: 600;
+        text-decoration: none;
+        transition: opacity 0.2s;
+      }
+
+      .item .demo:hover {
+        opacity: 0.88;
+      }
+
       footer {
         border-top: 1px solid var(--line);
         color: var(--muted);
@@ -547,7 +579,10 @@
                 A TypeScript monorepo for full-stack products: TanStack Start, a typed oRPC API, a
                 shadcn/ui design system, and builds for Node, Vercel and Cloudflare Workers.
               </p>
-              <span class="url">github.com/twinrise/shipstarter-tanstack-start-core →</span>
+              <div class="actions">
+                <a class="demo" href="https://tanstack-start-core-demo.shipstarter.dev/">Live demo ↗</a>
+                <span class="url">github.com/twinrise/shipstarter-tanstack-start-core →</span>
+              </div>
             </div>
           </article>
         </section>
