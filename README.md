@@ -1,6 +1,6 @@
 # twinrise.github.io
 
-The source of <https://twinrise.github.io/>, the homepage of Twinrise: the AI products [Maxh3](https://maxh3.io/), [H3img](https://h3img.app/) and [AI Rap Video](https://rapvideoai.io/), and the open-source [Shipstarter](https://github.com/twinrise/shipstarter-tanstack-start-core) TanStack Start template.
+The source of <https://twinrise.github.io/>, the homepage of Twinrise: the AI products [Maxh3](https://maxh3.io/), [H3img](https://h3img.app/) and [AI Rap Video](https://rapvideoai.io/), and the open-source [Shipstarter](https://github.com/twinrise/shipstarter-tanstack-start-core) TanStack Start template they are built on.
 
 GitHub Pages serves this repository's `main` branch as is. There is no build step.
 
